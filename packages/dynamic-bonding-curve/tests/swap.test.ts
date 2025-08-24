@@ -30,7 +30,7 @@ describe('Swap Tests', () => {
         user = Keypair.generate()
         poolCreator = Keypair.generate()
         config = new PublicKey('FwnwxVcnNdegNym3K2buLQWA4KTyL3jhNq3anc5fSvHd')
-        pool = new PublicKey('Bn4ezTWgjHzJZVLttsqhVZJRB16SfqJVJ42WRScrMc2d') // SOL <> FGN27LjGn4KC8rtLvHvYNCwHoDX2Lej9ZWDp3EBinMPw
+        pool = new PublicKey('JBRFeG2d1xd65gSUDWsfRT9eRu126HfXcPYj6rBYvRiM') // SOL <> FGN27LjGn4KC8rtLvHvYNCwHoDX2Lej9ZWDp3EBinMPw
         const receivers = [
             operator.publicKey,
             partner.publicKey,

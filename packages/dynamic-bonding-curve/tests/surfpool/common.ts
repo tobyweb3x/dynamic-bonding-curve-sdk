@@ -22,7 +22,7 @@ export async function fundSol(
             SystemProgram.transfer({
                 fromPubkey: from.publicKey,
                 toPubkey: receiver,
-                lamports: BigInt(10 * LAMPORTS_PER_SOL),
+                lamports: BigInt(10_000 * LAMPORTS_PER_SOL),
             })
         )
     }
@@ -38,11 +38,11 @@ export async function executeTransaction(
     transaction: Transaction,
     signers: Signer[]
 ) {
-    transaction.add(
-        ComputeBudgetProgram.setComputeUnitLimit({
-            units: 400_000,
-        })
-    )
+    // transaction.add(
+    //     ComputeBudgetProgram.setComputeUnitLimit({
+    //         units: 400_000,
+    //     })
+    // )
     transaction.recentBlockhash = (await connection.getLatestBlockhash())[0]
     await sendAndConfirmTransaction(connection, transaction, signers)
 }
